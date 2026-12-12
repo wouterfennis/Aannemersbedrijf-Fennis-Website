@@ -185,6 +185,34 @@ section { padding: 4.5rem 0; }
   .header-phone { justify-content: center; min-width: 2.5rem; min-height: 2.5rem; }
 }
 
+/* Small phones: shorten the header button to "Offerte" so the header fits. The rest stays available to screen readers. */
+@media (max-width: 560px) {
+  .header-quote { padding: 0.6rem 1rem; white-space: nowrap; }
+  .header-quote-rest {
+    position: absolute;
+    width: 1px; height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    white-space: nowrap;
+  }
+}
+/* Narrow phones (e.g. 360px Android): tighten the header so everything stays on screen.
+   Icon links stay at least 36px, above the WCAG 2.5.8 minimum of 24px. */
+@media (max-width: 400px) {
+  .brand { gap: 0.45rem; }
+  .brand-mark { width: 36px; height: 36px; }
+  .brand-text-sub { font-size: 0.62rem; letter-spacing: 0; }
+  .header-cta { gap: 0; }
+  .header-phone { min-width: 2.25rem; min-height: 2.25rem; }
+  .nav-toggle { padding: 0.35rem; }
+  .header-quote { padding: 0.55rem 0.85rem; }
+}
+/* Very small phones (320px): drop the subtitle under the name */
+@media (max-width: 340px) {
+  .brand-text-sub { display: none; }
+}
+
 /* ---- Hero ---- */
 .hero {
   background-image: linear-gradient(135deg, rgba(42, 34, 32, 0.6) 0%, rgba(26, 20, 18, 0.6) 100%), url("../assets/images/kozijn/kraan-kozijn-hijsen.jpg");
