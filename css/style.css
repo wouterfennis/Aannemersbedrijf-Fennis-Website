@@ -180,6 +180,9 @@ section { padding: 4.5rem 0; }
   .main-nav li:first-child { border-top: none; }
   .main-nav a { display: block; padding: 0.85rem 0; }
   .header-phone span { display: none; }
+  /* Icon-only phone/WhatsApp links: keep a comfortable tap target (WCAG 2.5.8) */
+  .header-cta { gap: 0.25rem; }
+  .header-phone { justify-content: center; min-width: 2.5rem; min-height: 2.5rem; }
 }
 
 /* ---- Hero ---- */
