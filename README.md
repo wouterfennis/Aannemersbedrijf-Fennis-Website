@@ -10,7 +10,7 @@ Deze repository bevat de statische website van Fennis Bouw- en Aannemersbedrijf 
 - **JavaScript**: één klein bestand [js/main.js](js/main.js), zonder dependencies. Regelt alleen:
   - het openen/sluiten van het mobiele navigatiemenu (hamburgerknop);
   - het automatisch invullen van het jaartal in de footer (`#current-year`).
-- **Analytics**: Google Analytics 4 (tag `G-4FBDWJ1TWJ`) is opgenomen in de `<head>` van elke pagina via het `async` gtag.js-snippet. Dit is de enige externe third-party request op de site.
+- **Analytics**: Google Analytics 4 (tag `G-4FBDWJ1TWJ`) laadt **pas na opt-in toestemming** via de cookiebanner. De banner staat onderaan elke pagina (`<section id="consent-banner">`), de logica in [js/consent.js](js/consent.js) (Global Privacy Control telt als weigering; Do Not Track geeft alleen een opmerking in de banner). "Cookie-instellingen" in de footer opent de banner opnieuw; details staan op [privacy.html](privacy.html). GA laadt alleen op het domein `aannemersbedrijf-fennis.nl`, dus lokaal testen stuurt niets naar Google. **Verandert de tracking, werk dan [privacy.html](privacy.html) bij en verhoog `VERSION` in `js/consent.js`**, zodat bezoekers opnieuw toestemming geven. Zet nooit meer het gtag-snippet direct in de `<head>`.
 - **Iconen/afbeeldingen**: [assets/images/logo.svg](assets/images/logo.svg) en [assets/images/favicon.svg](assets/images/favicon.svg) zijn eigen, simpele SVG's (monogram). Er zijn bewust géén foto's van de oude site overgenomen (auteursrecht/hotlinking vermijden). Echte projectfoto's worden ook als CSS `background-image`-banner ingezet (`.hero`, `.services-section` in [css/style.css](css/style.css)) — zie punt 5 voor de aandachtspunten.
 - **SEO / vindbaarheid**:
   - [robots.txt](robots.txt) en [sitemap.xml](sitemap.xml) voor zoekmachines.
@@ -27,6 +27,7 @@ Deze repository bevat de statische website van Fennis Bouw- en Aannemersbedrijf 
 | [diensten.html](diensten.html) | Volledig overzicht van alle bouw- en verbouwdiensten, met per dienst een CTA-link naar [contact.html](contact.html) |
 | [projecten.html](projecten.html) | Projectcategorieën / voorbeelden van uitgevoerd werk |
 | [over-ons.html](over-ons.html) | Bedrijfsgeschiedenis (sinds 1963, inclusief de omzetting naar B.V. in 2026) |
+| [privacy.html](privacy.html) | Privacyverklaring en cookie-uitleg (Google Analytics, hosting, Google Maps, contact via mail/WhatsApp) |
 | [contact.html](contact.html) | Adres, telefoon, e-mail, openingstijden, Google-reviewlink en kaart (geen contactformulier, alleen directe contactgegevens) |
 | [404.html](404.html) | Foutpagina bij niet-bestaande URL's |
 
@@ -68,7 +69,7 @@ Bezoek daarna `http://localhost:8000`.
 Zoek de betreffende sectie in het HTML-bestand van de pagina en pas de tekst aan. Er is geen CMS — alle content staat direct in de HTML.
 
 ### Navigatie of footer wijzigen
-Pas de wijziging toe in **elk** HTML-bestand (header en footer komen in alle 6 pagina's identiek voor). Gebruik zoeken-en-vervangen over alle bestanden om niets te missen.
+Pas de wijziging toe in **elk** HTML-bestand (header en footer komen in alle 7 pagina's identiek voor). Gebruik zoeken-en-vervangen over alle bestanden om niets te missen.
 
 ### Nieuwe pagina toevoegen
 1. Kopieer een bestaande pagina (bijv. `contact.html`) als basis voor consistente `<head>`, header en footer.

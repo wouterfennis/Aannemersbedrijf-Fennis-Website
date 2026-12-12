@@ -8,15 +8,6 @@
   <meta name="robots" content="noindex, follow">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4FBDWJ1TWJ"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-4FBDWJ1TWJ');
-  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Direct naar inhoud</a>
@@ -123,10 +114,34 @@
       <div class="footer-bottom">
         <span>&copy; <span id="current-year">2026</span> Fennis Bouw- en Aannemersbedrijf B.V. Alle rechten voorbehouden.</span>
         <span>KvK 99890887 &middot; Directeur: Rolf Fennis</span>
+        <span class="site-legal">
+          <a href="privacy.html">Privacy en cookies</a> &middot; <button type="button" class="consent-settings" data-consent-open>Cookie-instellingen</button>
+        </span>
       </div>
     </div>
   </footer>
 
+  <section id="consent-banner" class="consent" aria-labelledby="consent-title" hidden>
+    <h2 id="consent-title" class="consent__title">Analytische cookies</h2>
+    <p class="consent__text">
+      Mogen wij Google Analytics gebruiken om te zien welke pagina's worden bezocht? Dit plaatst cookies en stuurt
+      gebruiksgegevens naar Google, dat deze mogelijk in de Verenigde Staten verwerkt. Er wordt niets geladen tenzij
+      u akkoord gaat, en u kunt uw keuze altijd wijzigen via "Cookie-instellingen" onderaan elke pagina.
+      <a href="privacy.html">Privacy en cookies</a>
+    </p>
+    <p class="consent__signal consent__signal--gpc" hidden>
+      Uw browser stuurt een Global Privacy Control-signaal, dus analytics blijven uit tenzij u hier akkoord gaat.
+    </p>
+    <p class="consent__signal consent__signal--dnt" hidden>
+      Uw browser vraagt om niet gevolgd te worden. Analytics blijven uit tenzij u akkoord gaat.
+    </p>
+    <div class="consent__actions">
+      <button type="button" class="consent__button" data-consent="reject">Weigeren</button>
+      <button type="button" class="consent__button" data-consent="accept">Accepteren</button>
+    </div>
+  </section>
+
   <script src="js/main.js"></script>
+  <script src="js/consent.js" defer></script>
 </body>
 </html>
