@@ -90,9 +90,20 @@ Bij echte projectfoto's (`assets/images/kozijn/`, `assets/images/verbouwing/`, e
 ### SEO-bestanden actueel houden
 Bij toevoegen/verwijderen van pagina's: werk [sitemap.xml](sitemap.xml) bij. Bij grote inhoudelijke wijzigingen (diensten, bedrijfsgegevens): werk ook [llms.txt](llms.txt) en de JSON-LD-blokken bij.
 
+### Lighthouse-controle (CI)
+
+Bij elke pull request draait [.github/workflows/site-checks.yml](.github/workflows/site-checks.yml) Lighthouse CI op alle pagina's (3 runs per pagina, mobiel). De drempels staan in [lighthouserc.json](lighthouserc.json): performance minimaal 0,8, toegankelijkheid en SEO minimaal 0,95, best practices minimaal 0,9. Haalt een pagina dat niet, dan faalt de check; de volledige rapporten staan als artifact `lighthouse-reports` bij de workflow-run. Voeg een nieuwe pagina ook toe aan de `url`-lijst in `lighthouserc.json`.
+
+Lokaal draaien (Node.js nodig; op Windows met Edge in plaats van Chrome):
+
+```powershell
+$env:CHROME_PATH = "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+npx --yes @lhci/cli@0.17.x autorun --config=lighthouserc.json
+```
+
 ## 6. Publiceren / deployen
 
-Dit is een volledig statische site: alle bestanden kunnen direct naar elke statische hosting (bijv. gewone webhosting, Netlify, GitHub Pages, Vercel static) gekopieerd worden. Er is geen build- of deploy-script aanwezig — controleer bij het opzetten van hosting wel of het definitieve domein overeenkomt met de canonical/OG-URL's (zie punt 3).
+Dit is een volledig statische site: alle bestanden kunnen direct naar elke statische hosting (bijv. gewone webhosting, Netlify, GitHub Pages, Vercel static) gekopieerd worden. Er is geen build- of deploy-script aanwezig (alleen de Lighthouse-controle hierboven, die niets publiceert) — controleer bij het opzetten van hosting wel of het definitieve domein overeenkomt met de canonical/OG-URL's (zie punt 3).
 
 ## 7. Wat je NIET moet doen
 
