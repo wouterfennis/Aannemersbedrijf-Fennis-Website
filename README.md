@@ -103,7 +103,7 @@ npx --yes @lhci/cli@0.17.x autorun --config=lighthouserc.json
 
 ### SonarQube Cloud (CI)
 
-Bij elke pull request en elke push naar `master` analyseert [.github/workflows/sonarqube.yml](.github/workflows/sonarqube.yml) de HTML, CSS en JavaScript met SonarQube Cloud, in dezelfde organisatie (`wouterfennis`) als TimeForCode en de blog. De instellingen staan in [sonar-project.properties](sonar-project.properties). De workflow heeft het repository-secret `SONAR_TOKEN` nodig, en Automatic Analysis moet voor het project in SonarQube Cloud uit staan.
+Bij elke pull request en elke push naar `main` analyseert [.github/workflows/sonarqube.yml](.github/workflows/sonarqube.yml) de HTML, CSS en JavaScript met SonarQube Cloud, in dezelfde organisatie (`wouterfennis`) als TimeForCode en de blog. De instellingen staan in [sonar-project.properties](sonar-project.properties). De workflow heeft het repository-secret `SONAR_TOKEN` nodig, en Automatic Analysis moet voor het project in SonarQube Cloud uit staan.
 
 ## 6. Publiceren / deployen
 
