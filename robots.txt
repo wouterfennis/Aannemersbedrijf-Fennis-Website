@@ -1,3 +1,23 @@
+# AI-training is niet toegestaan (art. 15o Auteurswet / art. 4 Richtlijn (EU) 2019/790).
+# Zoekmachines en AI-zoekdiensten zijn welkom. Zie LICENSE, artikel 6.
+# AI training is not permitted. Search engines and AI search services are welcome.
+
+# --- AI-training crawlers: blocked ---
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: Bytespider
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: omgili
+Disallow: /
+
+# --- Everyone else (search engines, AI search and assistants): allowed ---
+# Includes Googlebot, Bingbot, Applebot, OAI-SearchBot, ChatGPT-User,
+# Claude-SearchBot, Claude-User and PerplexityBot.
 User-agent: *
 Allow: /
 
