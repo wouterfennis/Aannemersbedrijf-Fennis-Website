@@ -1,34 +1,269 @@
 Copyright (c) 2026 Fennis Bouw- en Aannemersbedrijf B.V.
 Alle rechten voorbehouden. / All Rights Reserved.
 
-De inhoud van deze repository — inclusief maar niet beperkt tot HTML, CSS,
-JavaScript, afbeeldingen, teksten en overige bestanden — is eigendom van
-Fennis Bouw- en Aannemersbedrijf B.V. en is auteursrechtelijk beschermd.
+Fennis Bouw- en Aannemersbedrijf B.V.
+Rozenstraat 82, 1214 BW Hilversum, Nederland
+KvK-nummer: 99890887
+https://aannemersbedrijf-fennis.nl
 
-Zonder voorafgaande schriftelijke toestemming van de rechthebbende is het
-niet toegestaan om:
-  - de inhoud geheel of gedeeltelijk te kopiëren, te reproduceren of te
-    distribueren;
-  - de inhoud te gebruiken voor commerciële of niet-commerciële doeleinden;
-  - afgeleide werken te maken op basis van de inhoud;
-  - de inhoud op te slaan in een geautomatiseerd gegevensbestand of openbaar
-    te maken via internet of andere media.
+De Nederlandse tekst is leidend. De Engelse vertaling is uitsluitend ter
+informatie. / The Dutch text prevails. The English translation is provided
+for information only.
 
-Voor vragen over gebruik of licenties kunt u contact opnemen via de
-contactgegevens op https://aannemersbedrijf-fennis.nl/contact.html
+===============================================================================
+NEDERLANDS
+===============================================================================
 
----
+1. Rechthebbende en beschermde inhoud
 
-The contents of this repository — including but not limited to HTML, CSS,
-JavaScript, images, text, and all other files — are the property of
-Fennis Bouw- en Aannemersbedrijf B.V. and are protected by copyright law.
+   1.1 De inhoud van deze repository en van de website
+       https://aannemersbedrijf-fennis.nl (samen: "de Inhoud") is eigendom
+       van, of in licentie gegeven aan, Fennis Bouw- en Aannemersbedrijf B.V.
+       ("de Rechthebbende").
 
-Without prior written permission from the copyright holder, you may not:
-  - copy, reproduce, or distribute the contents, in whole or in part;
-  - use the contents for any commercial or non-commercial purpose;
-  - create derivative works based on the contents;
-  - store the contents in a retrieval system or publish them via the
-    internet or any other medium.
+   1.2 De Inhoud omvat onder meer: broncode (HTML, CSS, JavaScript en
+       scripts), configuratiebestanden, teksten, foto's, afbeeldingen,
+       logo's, het grafisch ontwerp, de vormgeving en de structuur en
+       selectie van gegevens.
 
-For licensing enquiries, please use the contact details at
-https://aannemersbedrijf-fennis.nl/contact.html
+   1.3 De Inhoud wordt beschermd door de Auteurswet, de Databankenwet, de
+       Handelsnaamwet, het Benelux-Verdrag inzake de intellectuele eigendom
+       en overige toepasselijke wet- en regelgeving.
+
+2. Inhoud van derden
+
+   2.1 Logo's, merken en andere inhoud van derden, waaronder het logo van
+       Bouwend Nederland, blijven eigendom van hun respectieve
+       rechthebbenden. Zij worden uitsluitend gebruikt ter aanduiding van
+       een lidmaatschap of relatie en vallen niet onder deze voorwaarden.
+
+   2.2 Voor inhoud van derden gelden de voorwaarden van de betreffende
+       rechthebbende.
+
+3. Merken en handelsnaam
+
+   De naam "Fennis Bouw- en Aannemersbedrijf", het Fennis-logo en daarmee
+   verwante aanduidingen zijn handelsnamen en/of merken van de
+   Rechthebbende. Zonder voorafgaande schriftelijke toestemming is het niet
+   toegestaan deze te gebruiken op een wijze die verwarring kan veroorzaken
+   of de indruk wekt van een band met of goedkeuring door de Rechthebbende.
+
+4. Toegestaan gebruik
+
+   Zonder aanvullende toestemming is het toegestaan om:
+
+   a. de website te bezoeken en te bekijken, inclusief de daarbij
+      technisch noodzakelijke tijdelijke kopieën (art. 13a Auteurswet);
+   b. pagina's af te drukken of op te slaan voor persoonlijk gebruik in
+      verband met de dienstverlening van de Rechthebbende;
+   c. naar de website te linken, mits de link niet misleidend is en de
+      website niet in een frame van een andere website wordt getoond;
+   d. de Inhoud te citeren binnen de grenzen van art. 15a Auteurswet, met
+      duidelijke bronvermelding;
+   e. deze repository op GitHub te bekijken en te forken voor zover dat
+      voortvloeit uit de gebruiksvoorwaarden van GitHub. Dit geeft geen
+      recht op gebruik van de Inhoud buiten GitHub.
+
+5. Niet toegestaan gebruik
+
+   Zonder voorafgaande schriftelijke toestemming van de Rechthebbende is
+   het niet toegestaan om de Inhoud, geheel of gedeeltelijk:
+
+   a. te kopiëren, te verveelvoudigen, te verspreiden of openbaar te maken;
+   b. te gebruiken voor commerciële of niet-commerciële doeleinden, anders
+      dan bepaald in artikel 4;
+   c. te bewerken of als basis te gebruiken voor afgeleide werken,
+      waaronder een andere website, sjabloon of thema;
+   d. op te slaan in een geautomatiseerd gegevensbestand, anders dan
+      bepaald in artikel 4 en artikel 6;
+   e. te verkopen, te verhuren, in sublicentie te geven of op andere wijze
+      ter beschikking te stellen aan derden;
+   f. auteursrecht-, merk- of andere eigendomsvermeldingen te verwijderen
+      of te wijzigen.
+
+6. Tekst- en datamining en kunstmatige intelligentie
+
+   6.1 De Rechthebbende behoudt zich uitdrukkelijk het recht voor op tekst-
+       en datamining als bedoeld in art. 15o Auteurswet en art. 4 van
+       Richtlijn (EU) 2019/790. Het is niet toegestaan de Inhoud te
+       gebruiken voor het trainen, verfijnen of evalueren van
+       AI-modellen, of op te nemen in datasets daarvoor.
+
+   6.2 In afwijking van artikel 6.1 is het toegestaan om:
+       a. de website te indexeren voor zoekmachines;
+       b. de Inhoud op te halen en weer te geven door AI-assistenten en
+          AI-zoekdiensten om vragen van gebruikers te beantwoorden, mits met
+          bronvermelding en, waar mogelijk, een link naar de website.
+
+7. Geen garantie en beperking van aansprakelijkheid
+
+   De Inhoud wordt aangeboden zoals hij is ("as is"). De Rechthebbende
+   geeft geen garantie over de juistheid, volledigheid of actualiteit van de
+   Inhoud. Voor zover wettelijk toegestaan is de Rechthebbende niet
+   aansprakelijk voor schade die voortvloeit uit het gebruik van de Inhoud.
+
+8. Handhaving
+
+   8.1 Bij inbreuk op deze voorwaarden of op de rechten van de
+       Rechthebbende kan de Rechthebbende alle wettelijke maatregelen nemen,
+       waaronder het vorderen van staking van de inbreuk, schadevergoeding,
+       winstafdracht en vergoeding van proceskosten (art. 1019h Rv).
+
+   8.2 Het niet of niet direct handhaven van een recht houdt geen afstand
+       van dat recht in.
+
+9. Toestemming
+
+   Toestemming voor gebruik buiten deze voorwaarden is alleen geldig als
+   die schriftelijk is gegeven door de Rechthebbende. Een verleende
+   toestemming kan worden ingetrokken, tenzij schriftelijk anders is
+   overeengekomen.
+
+10. Nietigheid
+
+    Als een bepaling van deze voorwaarden nietig of vernietigbaar blijkt,
+    blijven de overige bepalingen volledig van kracht. De betreffende
+    bepaling wordt vervangen door een geldige bepaling die zo dicht
+    mogelijk aansluit bij het doel van de oorspronkelijke bepaling.
+
+11. Toepasselijk recht en bevoegde rechter
+
+    Op deze voorwaarden is uitsluitend Nederlands recht van toepassing.
+    Geschillen worden voorgelegd aan de bevoegde rechter van de Rechtbank
+    Midden-Nederland, tenzij dwingend recht anders bepaalt.
+
+12. Wijzigingen en contact
+
+    De Rechthebbende kan deze voorwaarden wijzigen. De versie in deze
+    repository is de geldende versie. Voor vragen over gebruik of licenties
+    kunt u contact opnemen via de contactgegevens op
+    https://aannemersbedrijf-fennis.nl/contact.html
+
+===============================================================================
+ENGLISH (TRANSLATION)
+===============================================================================
+
+1. Rights holder and protected content
+
+   1.1 The contents of this repository and of the website
+       https://aannemersbedrijf-fennis.nl (together: "the Content") are
+       owned by, or licensed to, Fennis Bouw- en Aannemersbedrijf B.V.
+       ("the Rights Holder").
+
+   1.2 The Content includes, among other things: source code (HTML, CSS,
+       JavaScript and scripts), configuration files, text, photographs,
+       images, logos, graphic design, layout, and the structure and
+       selection of data.
+
+   1.3 The Content is protected by the Dutch Copyright Act (Auteurswet), the
+       Dutch Database Act (Databankenwet), the Dutch Trade Name Act
+       (Handelsnaamwet), the Benelux Convention on Intellectual Property and
+       other applicable laws and regulations.
+
+2. Third-party content
+
+   2.1 Logos, trademarks and other third-party content, including the
+       Bouwend Nederland logo, remain the property of their respective
+       owners. They are used solely to indicate a membership or
+       relationship and are not covered by these terms.
+
+   2.2 Third-party content is subject to the terms of its respective owner.
+
+3. Trademarks and trade name
+
+   The name "Fennis Bouw- en Aannemersbedrijf", the Fennis logo and related
+   designations are trade names and/or trademarks of the Rights Holder. They
+   may not be used, without prior written permission, in any way that may
+   cause confusion or suggest a connection with or endorsement by the Rights
+   Holder.
+
+4. Permitted use
+
+   Without further permission, you may:
+
+   a. visit and view the website, including any technically necessary
+      temporary copies (art. 13a Auteurswet);
+   b. print or save pages for personal use relating to the Rights Holder's
+      services;
+   c. link to the website, provided the link is not misleading and the
+      website is not displayed within a frame on another website;
+   d. quote the Content within the limits of art. 15a Auteurswet, with
+      clear attribution;
+   e. view and fork this repository on GitHub to the extent this follows
+      from GitHub's Terms of Service. This grants no right to use the
+      Content outside GitHub.
+
+5. Prohibited use
+
+   Without prior written permission from the Rights Holder, you may not,
+   in whole or in part:
+
+   a. copy, reproduce, distribute or publish the Content;
+   b. use the Content for any commercial or non-commercial purpose, except
+      as set out in section 4;
+   c. modify the Content or use it as the basis for derivative works,
+      including another website, template or theme;
+   d. store the Content in a retrieval system, except as set out in
+      sections 4 and 6;
+   e. sell, rent, sublicense or otherwise make the Content available to
+      third parties;
+   f. remove or alter any copyright, trademark or other proprietary
+      notices.
+
+6. Text and data mining and artificial intelligence
+
+   6.1 The Rights Holder expressly reserves the right to text and data
+       mining within the meaning of art. 15o Auteurswet and art. 4 of
+       Directive (EU) 2019/790. The Content may not be used to train,
+       fine-tune or evaluate AI models, or be included in datasets for
+       those purposes.
+
+   6.2 Notwithstanding section 6.1, the following is permitted:
+       a. indexing the website for search engines;
+       b. retrieval and display of the Content by AI assistants and AI
+          search services to answer users' questions, with attribution and,
+          where possible, a link to the website.
+
+7. No warranty and limitation of liability
+
+   The Content is provided "as is". The Rights Holder gives no warranty as
+   to the accuracy, completeness or timeliness of the Content. To the
+   extent permitted by law, the Rights Holder is not liable for any damage
+   arising from the use of the Content.
+
+8. Enforcement
+
+   8.1 In the event of an infringement of these terms or of the Rights
+       Holder's rights, the Rights Holder may take any legal action,
+       including claims for an injunction, damages, surrender of profits and
+       reimbursement of legal costs (art. 1019h Dutch Code of Civil
+       Procedure).
+
+   8.2 Failure or delay in enforcing any right does not constitute a waiver
+       of that right.
+
+9. Permission
+
+   Permission for use beyond these terms is only valid if given in writing
+   by the Rights Holder. Permission may be withdrawn unless otherwise
+   agreed in writing.
+
+10. Severability
+
+    If any provision of these terms is found to be void or voidable, the
+    remaining provisions remain in full force. The provision concerned will
+    be replaced by a valid provision that comes as close as possible to the
+    purpose of the original.
+
+11. Governing law and jurisdiction
+
+    These terms are governed exclusively by Dutch law. Disputes will be
+    submitted to the competent court of the District Court of
+    Midden-Nederland (Rechtbank Midden-Nederland), unless mandatory law
+    provides otherwise.
+
+12. Changes and contact
+
+    The Rights Holder may amend these terms. The version in this repository
+    is the version in force. For licensing enquiries, please use the
+    contact details at https://aannemersbedrijf-fennis.nl/contact.html
