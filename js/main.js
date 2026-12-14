@@ -75,18 +75,24 @@
       lightboxImage.alt = img.alt;
       lightboxCaption.textContent = figcaption ? figcaption.textContent : "";
 
-      lightbox.removeAttribute("hidden");
-      document.body.classList.add("lightbox-open");
+      if (!lightbox.open) {
+        lightbox.showModal();
+        document.body.classList.add("lightbox-open");
+      }
       lightboxClose.focus();
     }
 
     function closeLightbox() {
-      lightbox.setAttribute("hidden", "");
+      lightbox.close();
+    }
+
+    // Fires for every way the dialog closes, including the browser's own Escape handling.
+    lightbox.addEventListener("close", function () {
       document.body.classList.remove("lightbox-open");
       if (lastFocusedTrigger) {
         lastFocusedTrigger.focus();
       }
-    }
+    });
 
     function showPrev() {
       var length = currentTriggers.length;
@@ -117,12 +123,10 @@
     });
 
     document.addEventListener("keydown", function (event) {
-      if (lightbox.hasAttribute("hidden")) {
+      if (!lightbox.open) {
         return;
       }
-      if (event.key === "Escape") {
-        closeLightbox();
-      } else if (event.key === "ArrowLeft") {
+      if (event.key === "ArrowLeft") {
         showPrev();
       } else if (event.key === "ArrowRight") {
         showNext();

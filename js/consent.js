@@ -13,10 +13,10 @@
   var MAX_AGE_MS = 1000 * 60 * 60 * 24 * 365;      // na 12 maanden opnieuw vragen
   var COOKIE_MAX_AGE_S = 60 * 60 * 24 * 390;       // _ga-cookies leven maximaal 13 maanden
 
-  var gaId = PRODUCTION_HOSTS.indexOf(location.hostname) !== -1 ? GA_ID : "";
+  var gaId = PRODUCTION_HOSTS.includes(location.hostname) ? GA_ID : "";
   var banner = document.getElementById("consent-banner");
-  var gpcNote = banner && banner.querySelector(".consent__signal--gpc");
-  var dntNote = banner && banner.querySelector(".consent__signal--dnt");
+  var gpcNote = banner?.querySelector(".consent__signal--gpc");
+  var dntNote = banner?.querySelector(".consent__signal--dnt");
   var opener = null;
   var loaded = false;
 
@@ -26,10 +26,11 @@
   function readChoice() {
     try {
       var saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
-      if (!saved || saved.v !== VERSION) return null;
+      if (saved?.v !== VERSION) return null;
       if (Date.now() - new Date(saved.at).getTime() > MAX_AGE_MS) return null;
       return saved.choice === "granted" || saved.choice === "denied" ? saved.choice : null;
     } catch (e) {
+      // Ongeldige JSON of opslag geblokkeerd: behandel dit als "nog geen keuze", zodat de banner opnieuw vraagt.
       return null;
     }
   }
@@ -74,7 +75,7 @@
     for (var i = 0; i < parts.length - 1; i++) domains.push("; domain=." + parts.slice(i).join("."));
     document.cookie.split(";").forEach(function (c) {
       var name = c.split("=")[0].trim();
-      if (name !== "_ga" && name.indexOf("_ga_") !== 0 && name !== "_gid") return;
+      if (name !== "_ga" && !name.startsWith("_ga_") && name !== "_gid") return;
       domains.forEach(function (d) {
         document.cookie = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" + d;
       });
@@ -110,7 +111,7 @@
     banner.addEventListener("click", function (e) {
       var button = e.target.closest("[data-consent]");
       if (!button) return;
-      var choice = button.getAttribute("data-consent") === "accept" ? "granted" : "denied";
+      var choice = button.dataset.consent === "accept" ? "granted" : "denied";
       saveChoice(choice);
       if (choice === "granted") loadAnalytics(); else removeAnalytics();
       hideBanner();

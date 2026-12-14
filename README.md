@@ -1,5 +1,9 @@
 # Website Fennis Bouw- en Aannemersbedrijf B.V. — Onderhoudshandleiding
 
+[![Security Issues](https://sonarcloud.io/api/project_badges/measure?project=wouterfennis_Aannemersbedrijf-Fennis-Website&metric=software_quality_security_issues)](https://sonarcloud.io/project/issues?id=wouterfennis_Aannemersbedrijf-Fennis-Website&impactSoftwareQualities=SECURITY&issueStatuses=OPEN%2CCONFIRMED)
+[![Reliability Issues](https://sonarcloud.io/api/project_badges/measure?project=wouterfennis_Aannemersbedrijf-Fennis-Website&metric=software_quality_reliability_issues)](https://sonarcloud.io/project/issues?id=wouterfennis_Aannemersbedrijf-Fennis-Website&impactSoftwareQualities=RELIABILITY&issueStatuses=OPEN%2CCONFIRMED)
+[![Maintainability Issues](https://sonarcloud.io/api/project_badges/measure?project=wouterfennis_Aannemersbedrijf-Fennis-Website&metric=software_quality_maintainability_issues)](https://sonarcloud.io/project/issues?id=wouterfennis_Aannemersbedrijf-Fennis-Website&impactSoftwareQualities=MAINTAINABILITY&issueStatuses=OPEN%2CCONFIRMED)
+
 Deze repository bevat de statische website van Fennis Bouw- en Aannemersbedrijf B.V. (Hilversum). Dit document is bedoeld voor toekomstig onderhoud: welke technologie is gebruikt, hoe de site is opgebouwd en hoe je wijzigingen veilig doorvoert.
 
 ## 1. Technologieën
