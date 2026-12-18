@@ -1,0 +1,13 @@
+{
+  "name": "aannemersbedrijf-fennis-website",
+  "private": true,
+  "scripts": {
+    "test": "node --test scripts/image-metadata.test.mjs",
+    "check:images": "node scripts/check-images.mjs",
+    "images:strip": "node scripts/check-images.mjs --strip",
+    "images:optimize": "node scripts/optimize-images.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}

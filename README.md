@@ -85,9 +85,9 @@ Pas de wijziging toe in **elk** HTML-bestand (header en footer komen in alle 7 p
 Alle styling staat in [css/style.css](css/style.css). Kleuren, afstanden en dergelijke via de CSS-variabelen in `:root` aanpassen werkt site-breed door; sectie-specifieke classes staan verderop in het bestand.
 
 ### Afbeeldingen toevoegen/vervangen
-Plaats bestanden in `assets/images/`. Gebruik gecomprimeerde formaten (JPG/PNG of SVG voor iconen), en voeg `width`/`height` en een beschrijvende `alt`-tekst toe.
+Plaats bestanden in `assets/images/`. Gebruik gecomprimeerde formaten (WebP of JPG voor foto's, SVG voor iconen; JPG voor `og:image`), en voeg `width`/`height` en een beschrijvende `alt`-tekst toe.
 
-Bij echte projectfoto's (`assets/images/kozijn/`, `assets/images/verbouwing/`, e.d.): strip eerst metadata met `./scripts/Remove-ImageMetadata.ps1 -Fix` en comprimeer tot ~1920px breed / een paar honderd KB.
+Bij echte projectfoto's (`assets/images/kozijn/`, `assets/images/verbouwing/`, e.d.): voer na `npm install` eerst `npm run images:strip` (verwijdert EXIF/XMP/IPTC: locatie, toestel, datum) en `npm run images:optimize` (WebP, max. 1920px breed) uit. `npm run check:images` draait ook in CI en laat een pull request falen zolang een foto nog zulke metadata bevat. Bekijk de foto daarnaast zelf op huisnummers, straatnamen, kentekens, leesbare documenten en gezichten van klanten of buren. Zie [scripts/README.md](scripts/README.md).
 
 **Foto als sectie-achtergrond** (zoals `.hero` of `.services-section` in [css/style.css](css/style.css)): dit is een CSS `background-image` met donkere overlay, geen `<img>`. Staat de sectie boven de vouw, voeg dan een `<link rel="preload" as="image" href="...">` toe in de `<head>` — de preload-scanner ziet CSS-achtergronden anders niet.
 
